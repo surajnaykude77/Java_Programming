@@ -16,10 +16,13 @@ class program21
     public static void main(String A[])
     {
         Scanner sobj = new Scanner(System.in);
+        String Name = null;
 
         System.out.println("Enter your name:");
-        String Name = sobj.nextLine();
+        Name = sobj.nextLine();
 
         System.out.println("Welcome "+Name);
+
+        sobj.close();
     }
 }
